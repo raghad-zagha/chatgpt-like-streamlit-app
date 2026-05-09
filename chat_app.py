@@ -45,7 +45,6 @@ st.write("This is a simple local chat application without using any external LLM
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
-# Show previous messages
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.write(message["content"])
