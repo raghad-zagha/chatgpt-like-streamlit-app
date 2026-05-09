@@ -6,7 +6,6 @@ st.set_page_config(
     page_icon="💬",
     layout="centered"
 )
-
 def get_mock_response(user_message):
     message = user_message.lower()
 
