@@ -7,7 +7,6 @@ st.set_page_config(
     layout="centered"
 )
 
-# Function to generate simple local responses
 def get_mock_response(user_message):
     message = user_message.lower()
 
@@ -43,7 +42,6 @@ def get_mock_response(user_message):
 st.title("💬 ChatGPT-like App Using Streamlit")
 st.write("This is a simple local chat application without using any external LLM or API.")
 
-# Create messages list if it does not exist
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
@@ -52,7 +50,6 @@ for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.write(message["content"])
 
-# User input
 user_input = st.chat_input("Type your message here...")
 
 if user_input:
